@@ -1,0 +1,49 @@
+SAMPLE PROFESSIONAL SERVICES AGREEMENT
+
+This Sample Professional Services Agreement (the "Agreement") is entered into on 1 August 2026 (the "Effective Date") by and between Acme Retail Private Limited, a company incorporated in India with its principal office in Bengaluru, Karnataka ("Client"), and Bluebird Analytics Private Limited, a company incorporated in India with its principal office in Pune, Maharashtra ("Service Provider").
+
+1. SERVICES
+
+Service Provider will provide data analytics, dashboard configuration, and related implementation services described in one or more written statements of work signed by both parties (each, an "SOW"). Each SOW forms part of this Agreement. Service Provider will perform the Services in a professional and workmanlike manner using personnel with appropriate skills and experience.
+
+2. TERM AND TERMINATION
+
+This Agreement begins on the Effective Date and continues for twelve (12) months unless terminated earlier in accordance with this section. Either party may terminate this Agreement or an SOW for convenience by giving the other party thirty (30) days' prior written notice. Either party may terminate immediately if the other party materially breaches this Agreement and fails to cure the breach within fifteen (15) days after receiving written notice describing the breach. Upon termination, Client will pay Service Provider for all Services properly performed and approved expenses incurred through the termination date.
+
+3. FEES AND PAYMENT
+
+Client will pay the fees set out in the applicable SOW. Unless an SOW states otherwise, Service Provider will invoice monthly in arrears. Client must pay undisputed invoices within thirty (30) days after receipt. Amounts not paid when due may accrue interest at the lower of one and one-half percent (1.5%) per month or the maximum rate permitted by law. Client must notify Service Provider in writing of any good-faith invoice dispute within ten (10) days after receipt of the invoice.
+
+4. CONFIDENTIALITY
+
+"Confidential Information" means non-public information disclosed by one party to the other that is marked confidential or that reasonably should be understood to be confidential, including business plans, customer information, pricing, technical information, and the terms of this Agreement. The receiving party will use Confidential Information only to perform or receive the Services and will protect it using at least reasonable care. These obligations do not apply to information that the receiving party can demonstrate was publicly available without breach, already known without confidentiality restrictions, independently developed, or rightfully received from a third party. The confidentiality obligations survive for three (3) years after termination of this Agreement.
+
+5. DATA PROTECTION
+
+To the extent Service Provider processes personal data for Client, Service Provider will process that data only on Client's documented instructions and will implement reasonable technical and organizational security measures. Service Provider will notify Client without undue delay after becoming aware of a confirmed unauthorized access to Client personal data. Service Provider may engage subprocessors only after providing Client at least ten (10) business days' advance written notice.
+
+6. INTELLECTUAL PROPERTY
+
+Upon Client's full payment of all applicable fees, Service Provider assigns to Client all right, title, and interest in the deliverables specifically created for Client under an SOW, excluding Service Provider's pre-existing materials, tools, templates, know-how, and general skills. Service Provider grants Client a perpetual, worldwide, non-exclusive, royalty-free license to use any pre-existing materials incorporated into the deliverables solely as necessary for Client's use of those deliverables.
+
+7. WARRANTIES AND DISCLAIMERS
+
+Service Provider warrants that the Services will substantially conform to the applicable SOW for thirty (30) days after delivery. Client's exclusive remedy for breach of this warranty is re-performance of the non-conforming Services or, if re-performance is not commercially reasonable, a refund of the fees paid for those Services. Except as expressly stated in this Agreement, each party disclaims all other warranties, including implied warranties of merchantability, fitness for a particular purpose, and non-infringement.
+
+8. LIMITATION OF LIABILITY
+
+Neither party will be liable to the other for any indirect, incidental, special, consequential, exemplary, or punitive damages, or for lost profits, revenue, data, or business opportunity, even if advised of the possibility of such damages. Each party's total aggregate liability arising out of or relating to this Agreement will not exceed the fees paid or payable by Client under the applicable SOW during the six (6) months preceding the event giving rise to liability. The limitations in this section do not apply to payment obligations, breach of confidentiality, fraud, or willful misconduct.
+
+9. INDEMNIFICATION
+
+Service Provider will defend Client against a third-party claim that the deliverables infringe that third party's intellectual property rights, and will indemnify Client for damages finally awarded or agreed in settlement, provided Client promptly notifies Service Provider and permits Service Provider to control the defense. Service Provider has no obligation for claims arising from Client materials, Client modifications, use contrary to documentation, or combination with items not supplied by Service Provider.
+
+10. GOVERNING LAW AND NOTICES
+
+This Agreement is governed by the laws of India, without regard to conflict-of-law principles. The courts located in Bengaluru, Karnataka will have exclusive jurisdiction over any dispute arising out of this Agreement. Notices must be in writing and sent by personal delivery, reputable courier, or email with confirmation of receipt to the addresses stated above or to a replacement address notified in writing.
+
+11. GENERAL
+
+Neither party may assign this Agreement without the other party's prior written consent, except in connection with a merger, acquisition, or sale of substantially all assets. This Agreement and its SOWs constitute the entire agreement between the parties regarding their subject matter and supersede prior discussions. Any amendment must be in writing and signed by authorized representatives of both parties. If any provision is held unenforceable, the remaining provisions will remain in effect.
+
+This sample is for product testing and demonstration only. It is not legal advice and should not be used as a binding agreement without review by qualified legal counsel.

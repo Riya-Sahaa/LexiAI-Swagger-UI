@@ -1,0 +1,32 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql+psycopg://lexiai:lexiai@db:5432/lexiai
+      CHROMA_PERSIST_DIR: /app/data/chroma
+      UPLOAD_DIR: /app/data/uploads
+    volumes:
+      - lexiai_data:/app/data
+    depends_on:
+      db:
+        condition: service_healthy
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: lexiai
+      POSTGRES_USER: lexiai
+      POSTGRES_PASSWORD: lexiai
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U lexiai -d lexiai"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  lexiai_data:
+  postgres_data:

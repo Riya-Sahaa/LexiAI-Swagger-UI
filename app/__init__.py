@@ -1,0 +1,1 @@
+"""LexiAI application package."""
